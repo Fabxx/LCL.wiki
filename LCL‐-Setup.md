@@ -19,3 +19,14 @@
   - **Update slang shaders**
 
 <img src="https://github.com/Fabxx/LCL/blob/main/wiki_assets/02.Update%20Settings.png?raw=true" alt="Update Settings" width="500" height="500"/><br>
+
+# Cores Installation
+
+- Download the LCL release in the <a href="https://github.com/Fabxx/LCL/releases/tag/3.0">Releases Section</a>
+  - If on Linux, you have to check what SSL backend you have, to do so execute the following command: `curl -V`
+    - The system will either output **libcurl/x.x.x OpenSSL/x.x.x** or **libcurl/x.x.x GnuTLS/x.x.x**
+    - Then download the corresponding SSL backend release
+  - If on Windows, there are two releases compiled with either **MSVC** compiler or **MinGW** compiler.
+    - These should not make a difference at all, but i personally recommend using the **MSVC** release.
+
+<img src="https://github.com/Fabxx/LCL/blob/main/wiki_assets/03.Release%20Section.png?raw=true" alt="Update Settings" width="300" height="400"/><br>
