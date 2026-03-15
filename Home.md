@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=00.LCL---Home" />
+<meta http-equiv="refresh" content="0; url=00.LCL‐ Home" />
