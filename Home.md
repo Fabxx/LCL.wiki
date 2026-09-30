@@ -14,6 +14,5 @@
     <li><a href="https://github.com/Rookfighter">Rookfighter for inifile-cpp library</a></li> 
     <li><a href="https://github.com/nlohmann">Nlohmann for its JSON library</a></li>
     <li><a href="https://github.com/curl">The Curl Organization for its CURL library</a></li>
-    <li><a href="">My dear friends Rebelboyexe, Midori, Wolf3r, Gerrys, Daze, Bitshifter. Thank you.</a></li>
   </ul>
 </div>
